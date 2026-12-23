@@ -6,7 +6,7 @@ Portrait of Murali Mohan
 
 Backend engineer building the payment systems behind a global bank. I work in Java and Spring Boot, and I care about transactions that never get lost.
 
-1.5+ years at TCS, for JPMCBengaluru, IndiaAWS Certified Cloud Practitioner450+ LeetCode problems
+Nearly 2 years at TCS, for JPMCBengaluru, IndiaAWS Certified Cloud Practitioner450+ LeetCode problems
 
 [GitHub](https://github.com/Potlimuralimohan)[LinkedIn](https://www.linkedin.com/in/murali-mohan-potli-7a6a11257/)[LeetCode](https://leetcode.com/u/Potli_Muralimohan123/)
 
@@ -27,10 +27,18 @@ Client: JPMC · Bengaluru · Apr 2025 to present
 
 - Enforced OTP-based authentication for secure transaction flows, and built a customer details module for real-time monitoring of customer activity.
 - Added Cassandra for high-throughput transaction storage and built REST APIs for third-party integrations.
-- Practise TDD with JUnit and Mockito, run contract verification for API validation, and run end-to-end validation in QA before every production release.
+- Use JUnit and Mockito for testing, run contract verification for API validation, and run end-to-end validation in QA before every production release.
 - Use Claude Code to build agents that automate financial workflows.
 
 ## Projects
+
+### [ShopLedger](https://github.com/Potlimuralimohan/ShopLedger)
+
+Java 21, Spring Boot, React, PostgreSQL, Spring Security, Spring Data JPA, Maven, JUnit, GitHub Actions
+
+- Built a full-stack point-of-sale and inventory application with REST APIs for billing, orders and customer credit.
+- Secured shop owner sign-in with Spring Security and BCrypt.
+- Implemented GST and coupon calculations, printable invoices, stock restoration on cancellation and gross profit reporting.
 
 ### E-commerce platform
 
@@ -41,28 +49,23 @@ Java, Spring Boot, Spring Cloud, MySQL, Redis, Kafka, Elasticsearch, Razorpay, J
 - Sped up API responses with Redis caching and improved query performance with MySQL indexing.
 - Added full-text search, filtering and sorting with Elasticsearch.
 
-### BookMyShow low-level design
-
-Java, OOP, Singleton, Builder, Factory, Decorator
-
-- Modelled movies, theatres, screens, seats and bookings with clean encapsulation.
-- Made seat booking thread-safe, so two users can never hold the same seat.
-- Used Singleton for central booking management and Builder for complex booking objects.
-- Drew class diagrams for seat locking, confirmation and payment flow.
-
 ## Skills
 
 Languages
 
 Java, SQL
 
+Frontend
+
+React, HTML, CSS, JavaScript
+
 Backend
 
-Spring Boot, Spring MVC, Spring Integration, Spring Data JPA, Hibernate, Spring Scheduler, REST APIs, Microservices, Apache Kafka
+Spring Boot, Spring MVC, Spring Security, Spring Integration, Spring Data JPA, Hibernate, Spring Scheduler, REST APIs, Microservices, Apache Kafka
 
 Testing and quality
 
-JUnit, Mockito, TDD, Contract Testing, DDD, Circuit Breaker
+JUnit, Mockito, Contract Testing
 
 Design
 
@@ -70,7 +73,7 @@ LLD, Builder, Singleton, Factory, Decorator, SOLID
 
 Databases
 
-MySQL, Redis, Cassandra
+MySQL, PostgreSQL, Redis, Cassandra
 
 DevOps and cloud
 
@@ -99,6 +102,8 @@ TCS AI HackathonBuilt a solution with RAG and Claude to solve a real-world probl
 AWS Certified Cloud PractitionerAmazon Web Services · 2026
 
 Claude Certified Developer FoundationsAnthropic · 2026 · score 911/1000
+
+Build with Codex — Certificate of CompletionOpenAI x GeeksforGeeks
 
 Master Spring Boot 3: Fundamentals, JPA, SecurityUdemy
 
